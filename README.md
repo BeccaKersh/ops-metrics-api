@@ -13,11 +13,25 @@ This project demonstrates backend service design for monitoring operational perf
 
 ## Architecture
 
+```text
+Metrics Service → API Endpoints → Monitoring / Dashboard Systems
+```
 
 ## Example Endpoints
 
-GET /metrics/system  
-GET /metrics/uptime  
-GET /metrics/errors  
+GET /metrics/system
 
-## How to Run
+GET /metrics/uptime
+
+GET /metrics/errors
+
+## How To Run
+
+py -3.12 -m uvicorn app.main:app --reload
+
+Then open: http://127.0.0.1:8000/docs
+
+## Example Use Case
+
+This project mirrors patterns used in backend monitoring services where system health and operational metrics are exposed through APIs for observability, analytics, and dashboarding.
+
